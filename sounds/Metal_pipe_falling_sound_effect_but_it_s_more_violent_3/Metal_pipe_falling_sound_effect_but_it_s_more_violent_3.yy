@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Metal_pipe_falling_sound_effect_but_it_s_more_violent_3",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":2.620975,
+  "exportDir":"",
+  "name":"Metal_pipe_falling_sound_effect_but_it_s_more_violent_3",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Metal_pipe_falling_sound_effect_but_it_s_more_violent_3.mp3",
+  "volume":1.0,
+}
