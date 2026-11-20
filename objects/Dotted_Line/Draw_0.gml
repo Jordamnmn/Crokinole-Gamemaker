@@ -1,11 +1,18 @@
-var target = instance_find(obj_Disc, 0)
-if (target = noone) {
-	exit
+//var target = instance_find(obj_Disc, 0)
+target = noone
+for (var i = 0; i < instance_number(obj_Disc); i++) {
+    temp = instance_find(obj_Disc, i);
+	if (temp != noone and temp.aiming) {
+		target = temp
+		continue
+	}
 }
+if (target == noone) { exit }
+
 target_x = target.x
 target_y = target.y
 
-var origin = noone
+origin = noone
 if (origin == noone) {
 	origin_x = mouse_x
 	origin_y = mouse_y
