@@ -1,7 +1,7 @@
 //var target = instance_find(obj_Disc, 0)
 target = noone
-for (var i = 0; i < instance_number(obj_Disc); i++) {
-    temp = instance_find(obj_Disc, i);
+for (var i = 0; i < instance_number(obj_disc); i++) {
+    temp = instance_find(obj_disc, i);
 	if (temp != noone and temp.aiming) {
 		target = temp
 		continue
